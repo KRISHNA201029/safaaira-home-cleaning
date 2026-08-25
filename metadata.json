@@ -1,0 +1,6 @@
+{
+  "name": "Safaaira.in - Premium Home Fabric Cleaning",
+  "description": "Professional deep fabric cleaning for sofas, curtains, carpets, and mattresses with eco-friendly sanitization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
